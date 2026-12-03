@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="64 110 384 270" width="384" height="270" fill="none">
+  <defs>
+    <!-- Primary Luminous Left Peak: Bright Mint Edge -> Rich Emerald -> Deep Jade -->
+    <linearGradient id="aaArmLeft" x1="72" y1="372" x2="242" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EE7B7" />
+      <stop offset="48%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+
+    <!-- Primary Right Peak: Crisp Emerald-Mint -> Deep Teal -> Architectural Petrol -->
+    <linearGradient id="aaArmRight" x1="200" y1="372" x2="438" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="52%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+
+    <!-- Tucked Fold Shadow Left (Origami Depth) -->
+    <linearGradient id="aaFoldShadowL" x1="138" y1="228" x2="232" y2="372" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#022C22" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+
+    <!-- Tucked Fold Shadow Right (Origami Depth) -->
+    <linearGradient id="aaFoldShadowR" x1="372" y1="228" x2="280" y2="372" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#042F2E" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+
+    <!-- Luminous Specular Rim Hairline -->
+    <linearGradient id="aaRimLight" x1="70" y1="118" x2="440" y2="372" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECFDF5" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#6EE7B7" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#99F6E4" stop-opacity="0.5" />
+    </linearGradient>
+
+    <!-- Node Halo -->
+    <radialGradient id="aaNodeGlow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Tucked Back Fold Ribbons -->
+  <polygon points="158.6,228.6 232.4,372 199.6,372 138.9,250.6" fill="url(#aaFoldShadowL)" />
+  <polygon points="353.4,228.6 279.6,372 312.4,372 373.1,250.6" fill="url(#aaFoldShadowR)" />
+
+  <!-- Front Beveled Monogram Arms -->
+  <polygon
+    points="71.6,372 192,117.7 242.9,227.3 215.9,240.3 192,194.3 104.4,372"
+    fill="url(#aaArmLeft)"
+    stroke="url(#aaRimLight)"
+    stroke-width="1.5"
+  />
+  <polygon
+    points="286.6,318 312.4,372 279.6,372 259.6,331"
+    fill="url(#aaArmRight)"
+    stroke="url(#aaRimLight)"
+    stroke-width="1.2"
+  />
+  <polygon
+    points="199.6,372 320,117.7 440.4,372 407.6,372 320,194.3 232.4,372"
+    fill="url(#aaArmRight)"
+    stroke="url(#aaRimLight)"
+    stroke-width="1.5"
+  />
+
+  <!-- Soft Radiant Halo Behind Circuit Nodes -->
+  <circle cx="235.0" cy="264.0" r="28" fill="url(#aaNodeGlow2)" />
+  <circle cx="281.0" cy="302.0" r="28" fill="url(#aaNodeGlow2)" />
+
+  <!-- Illuminated Circuit Stems & Cores -->
+  <line x1="229.4" y1="233.8" x2="235.0" y2="264.0" stroke="#6EE7B7" stroke-width="10" stroke-linecap="round" />
+  <line x1="273.1" y1="324.5" x2="281.0" y2="302.0" stroke="#5EEAD4" stroke-width="10" stroke-linecap="round" />
+  <circle cx="235.0" cy="264.0" r="10.5" fill="#34D399" />
+  <circle cx="281.0" cy="302.0" r="10.5" fill="#2DD4BF" />
+  <circle cx="235.0" cy="264.0" r="4.5" fill="#ECFDF5" />
+  <circle cx="281.0" cy="302.0" r="4.5" fill="#F0FDFA" />
+</svg>
